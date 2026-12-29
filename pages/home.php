@@ -1,26 +1,24 @@
 <?php
-
-/** @var mysqli $koneksi */
 $title = "SELAMAT DATANG DI HALAMAN UTAMA";
 ?>
 
-<!-- AREA SAMBUTAN -->
 <section class="home-hero mb-4">
-    <div class="hero-label">WEBSITE DAFTAR MAHASISWA</div>
-    <h1><?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8'); ?></h1>
+        <div class="hero-label">WEBSITE DAFTAR MAHASISWA</div>
 
-    <p class="hero-subtitle">
-        website ini dibuat untuk UAS pemograman
-    </p>
+        <h1><?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8'); ?></h1>
 
-    <a href="pages/tambah.php" class="btn btn-tambah-mahasiswa">
-        <span class="me-2"></span>
-        Tambah Data Mahasiswa
-    </a>
+        <p class="hero-subtitle">
+            website ini dibuat untuk UAS pemograman  
+        </p>
+
+        <a href="pages/tambah.php" class="btn btn-tambah-mahasiswa">
+            <span class="me-2">+</span>
+            Tambah Data Mahasiswa
+        </a>
     </div>
 </section>
 
-<!-- DAFTAR MAHASISWA -->
+
 <section class="daftar-mahasiswa">
 
     <div class="judul-daftar">
@@ -45,6 +43,7 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
                     <th class="text-center">Aksi</th>
                 </tr>
             </thead>
+
             <tbody>
                 <?php
                 while ($row = mysqli_fetch_assoc($query)) {
@@ -59,7 +58,6 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
                         $nama_belakang = $nama[1];
                     }
                 ?>
-
                     <tr>
                         <td>
                             <?= htmlspecialchars($nama_depan, ENT_QUOTES, 'UTF-8'); ?>
@@ -84,7 +82,7 @@ $title = "SELAMAT DATANG DI HALAMAN UTAMA";
 
                                 <a href="pages/hapus.php?id=<?= $id; ?>"
                                     class="btn btn-hapus"
-                                    onclick="return confirm('apakah anda yakin ingin menghapus data ini?')">
+                                    onclick="return confirm('Yakin ingin menghapus data ini?')">
                                     Hapus
                                 </a>
 
