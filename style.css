@@ -1,0 +1,279 @@
+:root{
+  --hitam: #111111;
+  --abu-gelap: #2b2b2b;
+  --abu-sedang: #555555;
+  --abu-muda: #e5e5e5;
+  --abu-kertas: #f5f5f5;
+  --kartu: #ffffff;
+  --teks: #141414;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  background: var(--abu-kertas);
+  color: var(--teks);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-utama{
+  background: var(--hitam);
+  padding: 12px 4%;
+  border-bottom: 2px solid #000;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+.navbar-brand{
+  color: #fff !important;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.navbar-brand small{
+  display: block;
+  font-size: 11px;
+  color: #cccccc;
+}
+.logo-icon{
+  font-size: 38px;
+  line-height: 1;
+  color: #fff;
+}
+
+.navbar-utama .nav-link{
+  color: #efefef;
+  font-weight: 600;
+  padding: 9px 15px !important;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+.navbar-utama .nav-link:hover{
+  background: #262626;
+  color: #fff;
+  border-color: #666;
+}
+.navbar-utama .nav-link.active{
+  background: #fff;
+  color: #000 !important;
+  border-color: #fff;
+}
+
+.navbar-toggler{ border: 1px solid rgba(255,255,255,0.5); padding: 6px 10px; }
+.navbar-toggler-icon{ filter: brightness(0) invert(1); }
+
+.konten-utama{
+  flex: 1;
+  width: 100%;
+  padding: 18px 4% 28px;
+}
+
+.home-hero{
+  background: var(--kartu);
+  border: 1px solid #d4d4d4;
+  border-radius: 0;
+  padding: 32px 34px;
+}
+.hero-content{ max-width: 840px; }
+.hero-label{
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--abu-sedang);
+  margin-bottom: 10px;
+}
+.hero-content h1{
+  color: var(--hitam);
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+.hero-subtitle{
+  font-style: italic;
+  color: var(--abu-sedang);
+  font-size: 1.05rem;
+}
+.hero-tambahan{ color: var(--abu-gelap); font-weight: 600; margin-bottom: 18px; }
+
+.btn-tambah-mahasiswa{
+  display: inline-block;
+  background: var(--hitam);
+  color: #fff;
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--hitam);
+}
+.btn-tambah-mahasiswa:hover{
+  background: #fff;
+  color: var(--hitam);
+  border-color: var(--hitam);
+}
+
+.daftar-mahasiswa{
+  background: var(--kartu);
+  border: 1px solid #dfd7e3;
+  border-radius: 0;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(43, 25, 61, 0.06);
+}
+
+.judul-daftar{ display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.judul-icon{
+  width: 44px; height: 42px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--hitam);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.judul-daftar h2{ margin: 0; font-size: 1.18rem; font-weight: 800; color: var(--hitam); white-space: nowrap; }
+.judul-garis{ height: 2px; flex: 1; background: var(--abu-gelap); }
+
+.tabel-mahasiswa{ width: 100%; border-color: #c9c9c9; color: var(--teks); }
+.tabel-mahasiswa thead th{
+  background: var(--hitam);
+  color: #fff;
+  padding: 13px 15px;
+  border-color: #3a3a3a;
+}
+.tabel-mahasiswa tbody td{ padding: 12px 15px; border-color: #dcdcdc; }
+.tabel-mahasiswa tbody tr:nth-child(even){ background: #f2f2f2; }
+.tabel-mahasiswa tbody tr:hover{ background: #e3e3e3; }
+
+.aksi-tombol{ display: flex; justify-content: center; align-items: center; gap: 7px; flex-wrap: wrap; }
+.aksi-tombol .btn{
+  min-width: 70px;
+  padding: 6px 11px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+.btn-show{
+  background: #fff;
+  color: #111;
+  border: 1.5px solid #111;
+}
+.btn-edit{
+  background: #4a4a4a;
+  color: #fff;
+  border: 1.5px solid #4a4a4a;
+}
+.btn-hapus{
+  background: #111;
+  color: #fff;
+  border: 1.5px solid #111;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.aksi-tombol .btn:hover{ filter: brightness(0.82); color: #fff; }
+.btn-show:hover{ background: #111; color: #fff; }
+
+.footer-utama{
+  width: 100%;
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--hitam);
+  color: #fff;
+  text-align: center;
+  padding: 12px 15px;
+  margin-top: auto;
+  border-top: 2px solid #000;
+}
+.footer-utama p{
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.profil-card {
+  max-width: 600px;
+  background: var(--kartu, #fffdf9);
+  border: 1px solid #dfd7e3 !important;
+  border-top: 2px solid var(--berry, #5c2751) !important;
+  border-radius: 0 !important;
+  box-shadow: 0 4px 14px rgba(43, 25, 61, 0.08) !important;
+}
+.profil-card {
+  border: 1px solid #dfd7e3 !important;
+  border-radius: 0 !important;
+}
+
+.profil-avatar{
+  width: 98px; height: 98px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--hitam);
+  color: #fff;
+  border: 2px solid #000;
+}
+.profil-nama{ color: var(--hitam); }
+.profil-jurusan{ color: var(--abu-sedang); }
+
+.btn-simpan{
+  background: var(--hitam);
+  color: #fff;
+  border: 2px solid var(--hitam);
+  border-radius: 7px;
+  font-weight: 700;
+}
+.btn-simpan:hover{ background: #fff; color: var(--hitam); }
+
+.btn-kembali,
+.btn-kembali.btn,
+.konten-utama .btn-kembali,
+.konten-utama .btn-success{
+  background-color: #ffffff !important;
+  color: var(--hitam) !important;
+  border: 2px solid var(--hitam) !important;
+  border-radius: 0 !important;
+  font-weight: 700;
+}
+.btn-kembali:hover,
+.konten-utama .btn-kembali:hover,
+.konten-utama .btn-success:hover{
+  background-color: var(--abu-muda) !important;
+  border-color: #000 !important;
+  color: #000 !important;
+}
+
+.navbar-utama .nav-link.active{ border-bottom: 2px solid #000; }
+.tabel-mahasiswa tbody td{ vertical-align: middle; }
+
+@media (max-width: 991.98px){
+  .navbar-collapse{ padding-top: 12px; }
+  .navbar-utama .nav-link{ margin-bottom: 5px; }
+  .konten-utama{ padding: 16px 3% 24px; }
+}
+
+@media (max-width: 767.98px){
+  .home-hero{ padding: 24px 18px; }
+  .btn-tambah-mahasiswa{ width: 100%; text-align: center; }
+  .daftar-mahasiswa{ padding: 14px; }
+  .tabel-mahasiswa{ min-width: 600px; }
+  .aksi-tombol{ flex-wrap: nowrap; }
+}
+
+@media (max-width: 576px){
+  .navbar-brand{ font-size: 1.25rem; }
+  .logo-icon{ font-size: 30px; }
+  .konten-utama{ padding: 12px; }
+  .footer-utama p{ font-size: 0.76rem; }
+  .profil-card .card-body{ padding: 22px !important; }
+  .profil-avatar{ width: 82px; height: 82px; }
+}
+
+@media (max-width: 400px){
+  .hero-content h1{ font-size: 1.45rem; }
+  .judul-daftar h2{ font-size: 1rem; }
+  .home-hero{ padding: 18px 14px; }
+}
+
+@media (max-height: 450px){
+  .navbar-utama{ padding: 5px 4%; }
+}
